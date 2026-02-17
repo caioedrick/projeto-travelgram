@@ -12,10 +12,15 @@
   --shape-transparency: #ffffff8f;
   --text-color-primary: #313131;
   --text-color-secundary: #6C6C6C;
+
+  --font-family: "Mulish", sans-serif;
+  --text-lg: bold 32px/125% var(--font-family);
+  --text: 16px/1.5 var(--font-family);
+  --text-md: normal 14px/170% var(--font-family);
+  --text-sm: normal 12px/170% var(--font-family);
 }
 
 body {
   color: var(--text-color-secundary);
   background-color: var(--background-color);
-  
 }
